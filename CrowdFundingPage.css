@@ -272,7 +272,9 @@ header:hover {
   max-width: 150%;
 } 
     img {
-      
+        position: absolute;
+         left: 25%;
+      bottom: 5%;
         height: 70vh;
         width: 150%;
        overflow:hidden;
