@@ -273,7 +273,7 @@ header:hover {
 } 
     img {
         position: absolute;
-         left: 25%;
+         left: -25%;
       bottom: 5%;
         height: 70vh;
         width: 150%;
