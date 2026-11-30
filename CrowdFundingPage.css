@@ -205,7 +205,8 @@ header:hover {
 @media(width <= 767px){
 
    body{
-     overflow: hidden;
+     overflow-x: hidden;
+     overflow-y: hidden;
    }
     /* Header */
     header {
@@ -265,12 +266,14 @@ header:hover {
         display: flex;
         justify-content: center;
         align-items: center;
-        overflow: hidden;
+     overflow-x: hidden;
+     overflow-y: hidden;
     } 
     img {
         height: 70vh;
         width: 140%;
-        overflow: hidden;
+     overflow-x: hidden;
+     overflow-y: hidden;
     }
 
 /* -------- Bottom Bar  -----------*/
