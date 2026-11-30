@@ -277,11 +277,10 @@ header:hover {
   }
     img {
         position: absolute;
-  left: -20%;
-      bottom: 5%;
+        left: -25%;
+        bottom: 5%;
         height: 70vh;
-        width: 140%;
-     
+        width: 150%;
      overflow-x: hidden;
      overflow-y: hidden;
     }
