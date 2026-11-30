@@ -263,8 +263,16 @@ header:hover {
         text-decoration: none;
     }    
 
-
+.slideshow-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+       overflow-x: hidden;
+     overflow-y: hidden;
+  max-width: 150%;
+} 
     img {
+      
         height: 70vh;
         width: 150%;
        overflow:hidden;
