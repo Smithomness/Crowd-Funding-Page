@@ -264,7 +264,7 @@ header:hover {
         align-items: center;
     } 
     img {
-        background-size: cover; 
+        height: 100%;
     }
 
 /* -------- Bottom Bar  -----------*/
