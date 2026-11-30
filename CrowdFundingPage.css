@@ -212,7 +212,7 @@ header:hover {
         font-size: 10vw;
         color: #333;
         text-shadow: 3px 3px 3px #333;
-        font-family: "Castro Titling";
+        font-family: "Castoro Titling";
         transition: ease-in-out 0.6s;
         z-index: 1;
     }
@@ -264,7 +264,7 @@ header:hover {
         align-items: center;
     } 
     img {
-        width:100%; 
+        background-size: cover; 
     }
 
 /* -------- Bottom Bar  -----------*/
