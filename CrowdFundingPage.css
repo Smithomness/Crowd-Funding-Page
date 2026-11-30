@@ -265,7 +265,7 @@ header:hover {
     img {
         height: 70vh;
         width: 140%;
-        overflow-y: hidden;
+        overflow: hidden;
     }
 
 /* -------- Bottom Bar  -----------*/
