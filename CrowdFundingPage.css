@@ -204,6 +204,9 @@ header:hover {
 
 @media(width <= 767px){
 
+body{
+  overflow-y: hidden;
+}
     /* Header */
     header {
         margin-top:15%;
