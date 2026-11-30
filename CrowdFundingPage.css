@@ -276,9 +276,12 @@ header:hover {
         align-items: center;  
   }
     img {
+        position: absolute;
+  left: 20%;
+      bottom: 5%;
         height: 70vh;
         width: 140%;
-      left:20%;
+     
      overflow-x: hidden;
      overflow-y: hidden;
     }
