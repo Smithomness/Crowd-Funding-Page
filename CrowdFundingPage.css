@@ -205,6 +205,7 @@ header:hover {
 @media(width <= 767px){
 
    body{
+      overflow:hidden;
      overflow-x: hidden;
      overflow-y: hidden;
    }
@@ -266,6 +267,7 @@ header:hover {
         display: flex;
         justify-content: center;
         align-items: center;
+       overflow:hidden;
      overflow-x: hidden;
      overflow-y: hidden;
     } 
@@ -274,6 +276,9 @@ header:hover {
           display: flex;
         justify-content: center;
         align-items: center;  
+    overflow:hidden;
+         overflow-x: hidden;
+     overflow-y: hidden;
   }
     img {
         position: absolute;
@@ -281,6 +286,7 @@ header:hover {
         bottom: 5%;
         height: 70vh;
         width: 150%;
+       overflow:hidden;
      overflow-x: hidden;
      overflow-y: hidden;
     }
