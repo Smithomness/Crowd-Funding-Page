@@ -269,6 +269,12 @@ header:hover {
      overflow-x: hidden;
      overflow-y: hidden;
     } 
+
+  .mySlides{
+          display: flex;
+        justify-content: center;
+        align-items: center;  
+  }
     img {
         height: 70vh;
         width: 140%;
