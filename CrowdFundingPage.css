@@ -203,10 +203,6 @@ header:hover {
 
 
 @media(width <= 767px){
-
-body{
-  overflow-y: hidden;
-}
     /* Header */
     header {
         margin-top:15%;
@@ -268,7 +264,8 @@ body{
     } 
     img {
         height: 70vh;
-        width: 130%;
+        width: 140%;
+        overflow-y: hidden;
     }
 
 /* -------- Bottom Bar  -----------*/
