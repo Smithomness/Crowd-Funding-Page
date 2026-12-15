@@ -11,129 +11,71 @@
 	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 	<link rel="manifest" href="/site.webmanifest">
-	<title>She's Gothic Fundraiser</title>
+	<title>She's Gothic.</title>
 </head>
-<body>
-<!-------  Header  ------>
-<header class="main-header">SHE'S GOTHIC.</header>
-<!------- Direct Contact --------->
-<div class="contact-info">
-    <p class="Email"></p>
-    <p class="Phone"></p>
+<header class="main-header">
+    <h1 class="mht"> SHE'S GOTHIC. </h1>
+</header>
+<!------------ Navy Nav Bar --------------->
+<div class="navy-container">
+<div class="Navy">
+    <nav class="navystuff">
+        <a href="{{ route('products.index3' {{--,['category' => $category->id]--}} ) }}"><button class="naval">All</button></a>
+        <a href="{{route('tops.index')}}"><button class="naval">Tops</button></a>
+        <a href="{{route('bottoms.index')}}"><button class="naval">Bottoms </button></a>
+        <a href="{{route('shoes.index')}}"><button class="naval">Footwear</button></a>
+        <a href="{{route('bags.index')}}"><button class="naval">Bags</button></a>
+    </nav>
 </div>
-<!------- Left Links ----->
-<div class="left-links">
-  <nav class="linkz">
-    <!-- <a href=" https://drive.google.com/drive/folders/19ELhwAsYcmcXJ8G4ylvEsFZnnhpZkAuX?usp=sharing">Eat Your Veggies</a> -->
-    <a href="https://gofund.me/36b4040b">Go Fund Me</a>
-    <a href="https://www.kickstarter.com/profile/shesgothic">Kick Starter</a>
-    <a href="#">Indiegogo</a>
-    <a href="https://crowdfundr.com/Shesgothic?ref=ab_7Dk368">Crowd Fundr</a>
-    <a href="#">Angel Investors</a>
-    <a href="https://www.paypal.com/ncp/payment/223SGJ5ES72TL">Paypal</a>
-    <a href="https://cash.app/$gothiccgirll">Cash App</a>
-  </nav>
-</div>	
-<!------- Right Links ------->
-<div class="right-links">
-  <nav class="linkz">
-    <a href="Funding Info Page.html#learnh">Learn About Us</a>
-    <a href="Funding Info Page.html#donate">Why Donate?</a>
-    <a href="Funding Info Page.html#spend">Spending Plan</a>
-    <a href="Funding Info Page.html#updates">Get Updates</a>
-    <a href="Funding Info Page.html#help?">Spread The Word</a>
-    <a href="Funding Info Page.html#contact">Contact</a>
-  </nav>
 </div>
-<!------- Slide Show Background ---------->
-<div class="slideshow-container">     
-  <div class="mySlides fade">
-    <img src="Assets\P Body Model Section.png" style="">
-    <div class="text"></div>
-  </div>
-  
-  <div class="mySlides fade">
-    <img src="Assets\Model Section img 2.png" style="">
-    <div class="text"></div>
-  </div>
-  
-  <div class="mySlides fade">
-    <img src="Assets\Model Section img 3.png" style="">
-    <div class="text"></div>
-  </div>
-  
-  <div class="mySlides fade">
-    <img src="Assets\b SWEATER.png" style="">
-    <div class="text"></div>
-  </div>
-    
-  <div class="mySlides fade">
-    <img src="Assets\pink sweater.png" style="">
-    <div class="text"></div>
-  </div>
-    
-  <div class="mySlides fade">
-    <img src="Assets\b hoodyyy.png" style="">
-    <div class="text"></div>
+
+<!---------- Slideshow ------------->
+<Section class="model-slideshow">
+  <div class="slideshow-container" style="max-height: 100%;">
+
+    <div class="mySlides fade">
+      <img src="{{asset('Images/indextest23.png')}}" style="width:100%; background-size:cover; filter:brightness(0.6);">
+      {{--<div class="text">Caption Text</div>--}}
+    </div>
+
+    <div class="mySlides fade">
+      <img src="{{asset('Images/indextest31400-2.png')}}" style="width:100%; filter:brightness(0.9);">
+    </div>  
+
+    <div class="mySlides fade">
+      <img src="{{asset('Images/indextest4.jpg')}}" style="width:100%; background-size:cover; filter:brightness(0.9);">
+    </div>
+
   </div>
 
-  <div class="mySlides fade">
-    <img src="Assets\Tnk2.png" style="">
-    <div class="text"></div>
-  </div>
-</div>
-  <div style="text-align:center">
-    <span class="dot"></span> 
-    <span class="dot"></span> 
-    <span class="dot"></span> 
-    <span class="dot"></span> 
+  <div style="text-align:center;">
     <span class="dot"></span> 
     <span class="dot"></span> 
     <span class="dot"></span> 
   </div>
-<!--------------- Slide Show Script ---------------->
+<!--- Script --->
+
 <script>
-    let slideIndex = 0;
-    showSlides();
-    function showSlides() {
-      let i;
-      let slides = document.getElementsByClassName("mySlides");
-      let dots = document.getElementsByClassName("dot");
-      for (i = 0; i < slides.length; i++) {
-        slides[i].style.display = "none";  
-      }
-      slideIndex++;
-      if (slideIndex > slides.length) {slideIndex = 1}    
-      for (i = 0; i < dots.length; i++) {
-        dots[i].className = dots[i].className.replace(" active", "");
-      }
-      slides[slideIndex-1].style.display = "block";  
-      dots[slideIndex-1].className += " active";
-      setTimeout(showSlides, 3000); // Currently set to change image every 3 seconds
-    }
+        let slideIndex = 0;
+        showSlides();
+        function showSlides() {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          let dots = document.getElementsByClassName("dot");
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";  
+          }
+          slideIndex++;
+          if (slideIndex > slides.length) {slideIndex = 1}    
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          slides[slideIndex-1].style.display = "block";  
+          dots[slideIndex-1].className += " active";
+          setTimeout(showSlides, 10000); // Currently set to change image every 10 seconds
+        }
 </script>
-<!------- Social Nav Bar ------->
-<div class = "social-linkss">
-  <a href = "https://www.facebook.com/shesgothic">
-      <i class = "fab fa-facebook-f"></i>
-  </a>
-  <a href = "https://x.com/ShesGothlc">
-      <i class = "fab fa-twitter"></i>
-  </a>
-  <a href = "https://www.instagram.com/shesgothlc/">
-      <i class = "fab fa-instagram"></i>
-  </a>
-  <a href = "https://www.linkedin.com/in/smith-joseph-443a86200/">
-      <i class = "fab fa-linkedin"></i>
-  </a>
-  <a href = "https://discord.gg/wWEfd8Sfy7">
-    <i class = "fab fa-discord"></i>
-  </a>
-</div>
-<!------------   Bottom Header   ------------>
-<nav class="bottom-nav">
-<h class="bottom-header">Crowd Funding</h>
-</div>
 
+</section>
 </body>
 </html>
