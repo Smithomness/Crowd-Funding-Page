@@ -1,56 +1,225 @@
-* body {
-  background: #ffffff;
-  overflow:hidden;
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-/* Hidden Scrollbar No-Jutsu */
-::-webkit-scrollbar {
+
+/*
+body{
+  background: pink;
+}
+  */
+
+/* ------------------------- Main Header ------------------------- */
+.main-header {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  font-family: "Akronim";
+  position: absolute;
+}
+.main-header h1 {
+  display: flex;
+  justify-content: center;
+  font-size: 10vw;
+  color: white;
+  text-shadow: #0f0f0f 3px 3px 3px;
+}
+
+h1.mht {
+    font-family: "Castri Titling";
+      position: absolute;
+}
+.mht {
+  display: flex;
+  justify-content: center;
+  color: white;
+  text-shadow: #0f0f0f 3px 3px 3px;
+
+}
+
+/* ------------------------------- Navy Nav Bat -------------------------------* /
+/*---------------- Category Nav Bar -----------------*/
+
+.navy-container{
+display: flex;
+justify-content: center;
+}
+.Navy {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  /*justify-content: space-evenly;*/
+  background: transparent;
+}
+
+.Navy{
+  position:absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  top: 25%;
+
+}
+
+.naval {
+  border: none;
+  background: transparent;
+  font-family: "Castoro Titling";
+  font-size: 2vw;
+  color: white;
+  transition: all 0.4s ease;
+}
+.naval:hover {
+  border: none;
+  background: transparent;
+  font-family: "Castoro Titling";
+  font-size: 2vw;
+  color: black;
+  transition: all 0.4s ease;
+}
+
+
+
+
+/* ---------------------->>      In Season Section      <<------------------------ */
+/* Gallery 2 */
+.gallery2 {
+  width: 1400px;
+  display: flex;
+  overflow-x: scroll;
+}
+.gallery2 div {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto auto auto; /* Possibly needs edit so hover effect looks correct */
+  grid-gap: 20px;
+  flex: none;
+}
+.gallery2 div img {
+  width: 25vw;
+  border: transparent solid 1px;
+  border-radius: 50%;
+  transition: transform 0.5s;
+  box-shadow: #0f0f0f 3px 3px 3px 10px;
+}
+.gallery2 div img:hover {
+  cursor: pointer;
+  transform: scale(1);
+}
+/* Hidden Scroll-Bar No-Jutsu 2 */
+.gallery2::-webkit-scrollbar {
   display: none;
 }
-/*------- Background ---------*/
-
-.slideshow-container{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-} 
-img {
-    width:100%; 
+/* Gallery Wrap */
+.gallery-wrap {
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-/* Caption text */
+/* Gallery Hover Effects */
+
+/*
+div.gallery2 img {
+  z-index: 1;
+}
+*/
+
+
+
+.responsive {
+  width: 100%;
+  height: auto;
+  /*opacity: 0.5;*/
+}
+
+/* ---------------------------------- Our Store ---------------------------------------- */
+
+.our-store{
+  display: flex;
+  justify-content: center;
+  height: 18vh;
+  width: 100%;
+  background: #0f0f0f;
+}
+
+.our-store h1{
+  font-family: 'Castri Titling';
+  /*font-family: 'Castoro Titling';*/
+  color:white;
+  font-size: 5vw;
+}
+
+
+
+
+
+/*--------------------------------> Slideshow Section <-----------------------------------*/
+/* Slideshow container */
+.slideshow-container {
+  overflow: hidden;
+  /*padding-top: 15%;*/
+  max-width: 100%;
+  border-color: #333;
+  position: relative;
+  z-index: -1;
+}
+
+@media(width <= 1000px ){
+  .slideshow-container {
+    overflow: hidden;
+    /*padding-top: 15%;*/
+    max-width: 100%;
+    border-color: #333;
+    position: relative;
+    z-index: -1;
+  }
+} 
+/* ---------------- Caption text --------------------* / 
 .text {
   color: #f2f2f2;
   font-size: 15px;
-
   position: absolute;
-  bottom: 8px;
-  width: 600px;
+  /*bottom: 8px;
+  width: 100%;
   text-align: center;
 }
+*/
+
 /* Number text (1/3 etc) */
 .numbertext {
   color: #f2f2f2;
   font-size: 12px;
-
   position: absolute;
   top: 0;
 }
 /* The dots/bullets/indicators */
-.dot {
-  height: 15px;
-  width: 15px;
-  margin: 0px;
-  background-color: transparent;
-  border-radius: 50%;
-  display: inline-block;
-  transition: background-color 0.6s ease;
-}
 .active {
   background-color: transparent;
 }
+
+/* Create Corousel Animation - CSS or Potentially with Detail Page JS */
+/*
+.slide{
+  animation-name: slide;
+  animation-duration: 2s;
+}
+@keyframes slide{
+  from{
+     left:0%;
+  }
+  to{
+    right: 100%;
+  }
+}
+*/
+
 /* Fading animation */
 .fade {
   animation-name: fade;
-  animation-duration: 1.5s;
+  animation-duration: 5s;
 }
 @keyframes fade {
   from {
@@ -66,296 +235,65 @@ img {
     font-size: 11px;
   }
 }
-/*--------- She's Gothic Header ------------*/
-header {
-  display: flex;
-  justify-content: center;
-  font-size: 6.5vw;
-  color: #333;
-  text-shadow: 3px 3px 3px #333;
-  font-family: "Castro Titling";
-  transition: ease-in-out 0.6s;
-  z-index: 1;
-}
-/*-------- Left Links ---------*/
-.left-links {
-  position: absolute;
-  top: 100px;
-  left: 4vw;
-  z-index: 1;
-}
-/*-------- Right Links -------*/
-.right-links {
-  position: absolute;
-  top: 100px;
-  right: 4vw;
-  z-index: 1;  
-}
-/*---------- Color & Effetcts for links ----------*/
-.linkz a{
-  font-size: 3.3vw;
-  font-family: "Castoro Titling";
-  color: #f3b9de;
-  transition: ease-in-out 0.5s;
-  text-shadow: 2px 2px 2px #333;
-}
-.linkz {
-  display: flex;
-  flex-direction: column;
-  color: #333;
-  font-size: 3.3vw;
-  font-family: "Castoro Titling";
-  transition: ease-in-out 0.5s;
-  z-index: 1;
-}
-.linkz :hover {
-  font-size: 45px;
-  color: #333;
-  transition: ease-in-out 0.5s;
-}
-.left-links a, .right-links a {
-  text-decoration: none;
-}
-/* ---------- Crowd Funding Page Header ----------- */
-.bottom-header {
-  display: flex;
-  justify-content: center;
-  font-family:"Castoro Titling";
-  background: linear-gradient(to bottom,
-  #333,
-  #ffffff
-  );
-  -webkit-background-clip: text;
-  color: transparent;
-  font-size: 45px;
-  text-shadow: 2px 2px 2px #333;
-}
-/* -------- Bottom Bar  -----------*/
-.bottom-nav {
-  position: absolute;
-  left: 0px;
-  bottom: 0px;
-  height: 57px;
-  width: 100%;
-  transition: ease-in-out 0.5s;
-  z-index: 1;
-}
-.bottom-nav {
-  position: absolute;
-  left: 0px;
-  bottom: 0px;
-  height: 57px;
-  width: 100%;
-  background: #f3b9de;
-  transition: ease-in-out 0.5s;
-  z-index: 1;
-}
-.bottom-nav:hover {
-  position: absolute;
-  bottom: 0px;
-  height: 57px;
-  width: 100%;
-  background: #f3b9de;
-  transition: ease-in-out 0.5s;
-  z-index: 1;
-}
-/*--------- Social Links ------------------- */
-.social-linkss {
-  position: absolute;
-  top: 2%;
-  padding-left: 80px;
-  display: flex;
-  align-items: center;
-  z-index: 1;
-}
-.social-linkss a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  color: #000;
-  border: 1px solid #000;
-  margin: 0 0.2rem;
-  border-radius: 50%;
-  text-decoration: none;
-  font-size: 0.8rem;
-  transition: all 0.4s ease;
-  z-index: 100;
-}
-.social-linkss a:hover {
-  background: #f3b9de;
-  border-color: transparent;
-  color: #fff;
-  z-index: 100;
-}
 
 
 
-/* ---------- Header Hover ------------>
-header:hover {
-    position: absolute;
-    left: 35vw;
-    font-size: 75px;
-    color: white;
-    font-family: 'Castro Titling';
-    transition: ease-in-out 0.6s;
-} */
+    /*--------------------- Category Section ---------------------- */
+    /*Header*/
+    h1.categories {
+      margin: 27px;
+    }
+    .categories {
+      font-size: 40px;
+      transition: 3s;
+      text-align: center;
+      font-family: "Akronim";
+      font-weight: normal;
+      color: white;
+    }
+    /*Category Section Images*/
+    .imgsliders {
 
+      width: 100%;
+      display: flex;
+      z-index: -1;
 
-@media(width <= 1000px){
-
-   body{
-      overflow:hidden;
-     overflow-x: hidden;
-     overflow-y: hidden;
-   }
-    /* Header */
-    header {
-        margin-top:15%;
-        display: flex;
-        justify-content: center;
-        font-size: 10vw;
-        color: #333;
-        text-shadow: 3px 3px 3px #333;
-        font-family: "Castoro Titling";
-        transition: ease-in-out 0.6s;
-        z-index: 1;
+      
+    }
+    .imgsize {
+          width: 100%;
+        height: 140%;
+            transition: ease-in 0.7s;
     }
 
-    /*-------- Left Links ---------*/
-    .left-links {
-        position: absolute;
-        top: 30%;
-        left: 4vw;
-        z-index: 1;
+    .imgsize ::hover {
+      width: 100%;   
+      height: 140%;
+        transition: ease-in 0.7s; 
     }
-        /*-------- Right Links -------*/
-    .right-links {
-        position: absolute;
-        top: 30%;
-        right: 4vw;
-        z-index: 1;  
+    .imgsize img {
+    height: 140%;
+      width: 25%;
+      flex: 1;
     }
-        /*---------- Color & Effetcts for links ----------*/
-    .linkz a{
-        font-size: 3.3vw;
-        font-family: "Castoro Titling";
-        color: #f3b9de;
-        transition: ease-in-out 0.5s;
-        text-shadow: 2px 2px 2px #333;
-        margin-bottom: 7%;
-    }
-    .linkz {
-        display: flex;
-        flex-direction: column;
-        color: #333;
-        font-size: 3.3vw;
-        font-family: "Castoro Titling";
-        transition: ease-in-out 0.5s;
-        z-index: 1;
-    }
-    .linkz :hover {
-        font-size: 3.3vw;
-        color: #333;
-        transition: ease-in-out 0.5s;
-    }
-    .left-links a, .right-links a {
-        text-decoration: none;
-    }    
+    .imgsize img:hover {
+      height: 140%;
+      width: 25%;
+      flex: 1;
 
-.slideshow-container{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-       overflow-x: hidden;
-     overflow-y: hidden;
-  max-width: 150%;
-} 
-    img {
-        position: absolute;
-         left: -25%;
-      bottom: 5%;
-        height: 70vh;
-        width: 150%;
-       overflow:hidden;
-     overflow-x: hidden;
-     overflow-y: hidden;
+    }
+    .fontz {
+      max-height: 100%;
     }
 
-/* -------- Bottom Bar  -----------*/
-    .bottom-nav {
-    position: absolute;
-    left: 0px;
-    bottom: 0px;
-    height: 57px;
-    width: 100%;
-    transition: ease-in-out 0.5s;
-    z-index: 1;
+
+    /* ----------- Card CSS ----------------- */
+    .card-title{
+      font-size: 2vw;
     }
-    .bottom-nav {
-    position: absolute;
-    left: 0px;
-    bottom: 0px;
-    height: 57px;
-    width: 100%;
-    background: #f3b9de;
-    transition: ease-in-out 0.5s;
-    z-index: 1;
-    }
-    .bottom-nav:hover {
-    position: absolute;
-    bottom: 0px;
-    height: 57px;
-    width: 100%;
-    background: #f3b9de;
-    transition: ease-in-out 0.5s;
-    z-index: 1;
-    }
-    .bottom-header {
-        display: flex;
-        justify-content: center;
-        text-align: center;
-        font-family:"Castoro Titling";
-        background: linear-gradient(to bottom,
-        #333,
-        #ffffff
-        );
-        -webkit-background-clip: text;
-        color: transparent;
-        font-size: 10vw;
-        text-shadow: 2px 2px 2px #333;
+    .p-info{
+      margin: 0;
+      background-color: #f2f2f2;
     }
 
-/*--------- Social Links ------------------- */
-.social-linkss {
-  position: absolute;
-  top: 2%;
-  padding-left: 80px;
-  display: flex;
-  align-items: center;
-  z-index: 1;
-}
-.social-linkss a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  color: #000;
-  border: 1px solid #000;
-  margin: 0 0.2rem;
-  border-radius: 50%;
-  text-decoration: none;
-  font-size: 0.8rem;
-  transition: all 0.4s ease;
-  z-index: 100;
-}
-.social-linkss a:hover {
-  background: #f3b9de;
-  border-color: transparent;
-  color: #fff;
-  z-index: 100;
-}
-
-}
+    
