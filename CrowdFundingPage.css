@@ -25,13 +25,14 @@ body{
 .main-header h1 {
   display: flex;
   justify-content: center;
+  font-family: "sans-serif";
   font-size: 10vw;
   color: white;
   text-shadow: #0f0f0f 3px 3px 3px;
 }
 
 h1.mht {
-    font-family: "Castri Titling";
+    font-family: "sans-serif";
       position: absolute;
 }
 .mht {
