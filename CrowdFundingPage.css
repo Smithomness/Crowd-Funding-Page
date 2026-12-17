@@ -295,5 +295,16 @@ div.gallery2 img {
       margin: 0;
       background-color: #f2f2f2;
     }
+/* ----------------------------  Mobile Respinsive Design [700px Break Point] ----------------------------   */      
+@media(width <= 700px ){
+  
+  /* Slide Show Image Sizing */ 
+  div.mySlides.fade img{
+    width: 1200px;
+    margin-left:-450px;
+    filter:brightness(0.6);
+  }
 
+
+}
     
