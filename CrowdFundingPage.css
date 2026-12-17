@@ -19,7 +19,7 @@ body{
   display: flex;
   justify-content: center;
   width: 100%;
-  font-family: "Akronim";
+  font-family: "sans-serif";
   position: absolute;
 }
 .main-header h1 {
